@@ -1,5 +1,9 @@
 # Wraith Warden: WRAITH for Kiro Crew
 
+![The Kiro Crew inside the WRAITH mansion](docs/img/wr_95.jpg)
+
+<p><img src="docs/img/wr_3.jpg" width="49%"> <img src="docs/img/wr_20.jpg" width="49%"></p>
+
 The Wraith Warden as a Kiro Crew app. It is part of [WRAITH](https://github.com/kosesena/wraith), which
 proves, requirement by requirement, that a Kiro spec's tests really guard it: it plants small bugs
 (mutants) in the code and traces every one that slips past the tests back to the requirement it breaks.
